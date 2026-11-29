@@ -22,4 +22,12 @@ The canonical and Open Graph URLs target https://victorsotofr.github.io/. The pu
 
 ## Content notes
 
-Experience titles and dates follow Victor's supplied LinkedIn content and corrections; the résumé supplies short descriptions. INY World and Databird show years only. Technical lines describe the relevant product stack, not ownership of every component. Chess is a local project mention only: no book content, exercises, diagrams, or private project assets are included.
+Experience titles and dates follow Victor's supplied LinkedIn content and corrections; the résumé supplies short descriptions. Private Admin Office and DataBird show years only. Technical lines describe the relevant product stack, not ownership of every component. Selected projects link only to public repositories; a project's status label (`Ongoing`, `Beta`, `Archived`) follows its repository README.
+
+## Checks
+
+```sh
+python3 -m unittest discover tests
+```
+
+The tests enforce the invariants in [`STATE_MACHINES.md`](STATE_MACHINES.md). Both files are served by GitHub Pages along with the site.
